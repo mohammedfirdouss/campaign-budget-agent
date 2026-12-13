@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+dataset/
+output.csv
+code/cache/
+code/runs/
+code/traces/
+*.zip
+.DS_Store
